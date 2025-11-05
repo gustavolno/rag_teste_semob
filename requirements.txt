@@ -1,0 +1,5 @@
+docling
+sentence-transformers
+sqlalchemy
+psycopg2-binary
+pgvector
